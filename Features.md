@@ -1,5 +1,3 @@
-# SQBG Features
-
 Here are some features in Squishy Button Game:
 ## Pet button
 The button with a cat face (:3) has many states, and those states have actions behind them.
