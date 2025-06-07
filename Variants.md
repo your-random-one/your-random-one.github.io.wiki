@@ -1,4 +1,3 @@
-# SQBG Variants 
 ## MinimaButtons
 - No styling
 - No pet button
