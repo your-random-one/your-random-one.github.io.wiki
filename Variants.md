@@ -9,4 +9,4 @@
 ## MinimaButtons (multiplayer)
 - Work In Progress.
 - May not function at times.
-- May need the link updated. [Here it is.](https://0e3c-2605-ef80-20-6819-00-1063-c9f9.ngrok-free.app)
+- May need the link updated. [Here it is.](https://335c-2605-ef80-2b-18bc-00-660-55fe.ngrok-free.app)
