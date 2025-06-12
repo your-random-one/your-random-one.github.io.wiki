@@ -7,6 +7,4 @@
 - Not cool enough for Google to crawl and index
 - :3
 ## MinimaButtons (multiplayer)
-- Work In Progress.
-- May not function at times.
-- May need the link updated. [Here it is.](https://335c-2605-ef80-2b-18bc-00-660-55fe.ngrok-free.app)
+- All done! [YAY](https://sparrow-needed-repeatedly.ngrok-free.app)
